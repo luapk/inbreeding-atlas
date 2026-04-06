@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \" import\\('@react-three/drei'\\).then\\(\\(\\) => console.log\\('drei ok'\\)\\).catch\\(e => console.log\\('err', e.message\\)\\); \")",
+      "Bash(npm install:*)",
+      "Bash(node -e ':*)"
+    ]
+  }
+}
